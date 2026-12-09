@@ -1,0 +1,9 @@
+numpy
+scipy
+pandas
+matplotlib
+opencv-python
+shapely
+motmetrics
+torch
+ultralytics

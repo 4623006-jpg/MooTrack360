@@ -1,22 +1,27 @@
-# すべて無視。そのあと、コードと文書だけを許可する
-*
-!*/
-!*.py
-!*.md
-!README.txt
-!requirements.txt
-!pyproject.toml
-!*.sh
-!.gitignore
-# 許可した中でも、データや生成物、秘密のファイルは除く
-.env
-trash/
-sa_out/
-model/
+# Python
 __pycache__/
+*.pyc
 .venv/
+.python-version
+
+# 実行で生成されるもの
 baseline_out/
-!calibration/Farm2_Area_1_Artboard_config_.json
-!research/idf1_check/bev_calibration_refined/*.json
-!calibration/Farm2_Area_1_Artboard_config_.json
-!research/idf1_check/bev_calibration_refined/*.json
+**/yolo_cache_ver1/
+*.pkl
+*.mp4
+*.avi
+
+# モデル・データ(再配布しない。README のデータ配置を参照)
+*.pt
+*.pth
+data/
+dataset/
+*.jpg
+*.jpeg
+!results/**/*.jpg
+!docs/**/*.jpg
+
+# OS・エディタ
+.DS_Store
+.idea/
+.vscode/
